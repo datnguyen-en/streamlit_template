@@ -62,3 +62,16 @@ with col2:
 with col3:
     num_institutions = df[INSTITUTION_COL].nunique()
     st.metric("Number of Institutions", num_institutions)
+
+# Navigation buttons to the other pages
+st.markdown("---")
+st.subheader("Explore the Data")
+btn_col1, btn_col2 = st.columns(2)
+
+with btn_col1:
+    if st.button("Degrees Over Time"):
+        st.switch_page("pages/degrees_over_time.py")
+
+with btn_col2:
+    if st.button("Degrees by Institution"):
+        st.switch_page("pages/degrees_by_institution.py")

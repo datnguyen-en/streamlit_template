@@ -20,6 +20,10 @@ from streamlit_template_pkg.visualizations import create_institution_bar_chart
 # Load cached data
 df = load_awards_data(CSV_PATH)
 
+#  Navigate back to the main page
+if st.button("Home"):
+    st.switch_page("app.py")
+
 st.title("Degrees by Institution")
 st.write("See details about degrees awarded at a specific Massachusetts public higher education institution.")
 
