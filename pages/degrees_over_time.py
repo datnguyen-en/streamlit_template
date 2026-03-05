@@ -18,6 +18,10 @@ from streamlit_template_pkg.visualizations import create_degrees_over_time_chart
 df = load_awards_data(CSV_PATH)
 
 # Headlines
+# Navigate back to the main page
+if st.button("Home"):
+    st.switch_page("app.py")
+
 st.title("Degrees Over Time")
 st.write("Visualize the trend of postsecondary degrees conferred at Massachusetts public institutions over time.")
 
